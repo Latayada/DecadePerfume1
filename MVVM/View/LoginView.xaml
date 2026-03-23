@@ -20,6 +20,8 @@
                 </LinearGradientBrush>
             </Frame.Background>
 
+            
+            
             <StackLayout Spacing="12" VerticalOptions="Center">
 
                 <!-- TITLE -->
